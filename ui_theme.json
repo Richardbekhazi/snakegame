@@ -1,0 +1,78 @@
+{
+  "global": {
+    "text_color": "#EDEDED",
+    "shape": "rounded_rectangle",
+    "shape_corner_radius": 8
+  },
+  "UIButton": {
+    "colours": {
+      "normal_bg": "#2B2F36",
+      "hovered_bg": "#3A3F47",
+      "disabled_bg": "#1F2328",
+      "selected_bg": "#425A78",
+      "active_bg": "#2E3842",
+      "normal_text": "#EDEDED",
+      "hovered_text": "#FFFFFF",
+      "disabled_text": "#888888",
+      "selected_text": "#FFFFFF"
+    },
+    "misc": {
+      "border_width": 2,
+      "border_colour": "#445364",
+      "shadow_width": 0
+    }
+  },
+  "UIButton#primary": {
+    "colours": { "selected_bg": "#4E6E8E" }
+  },
+  "UIButton#accent": {
+    "colours": {
+      "normal_bg": "#1D5F5B",
+      "hovered_bg": "#25756F",
+      "selected_bg": "#2A8E86"
+    },
+    "misc": { "border_colour": "#3CAAA0" }
+  },
+  "UILabel#section_label": {
+    "font": { "name": "arial", "size": 16 },
+    "colours": { "normal_text": "#B7C0CC" }
+  },
+  "UIPanel": {
+    "colours": { "dark_bg": "#161A1E" },
+    "misc": {
+      "border_width": 2,
+      "border_colour": "#313843"
+    }
+  },
+  "UIPanel#left_panel": {
+    "colours": { "dark_bg": "#121418" }
+  },
+  "UIPanel#preview_panel": {
+    "colours": { "dark_bg": "#13171B" }
+  },
+  "UILabel#preview_title": {
+    "font": { "name": "arial", "size": 20, "bold": 1 }
+  },
+  "UIDropDownMenu": {
+    "colours": {
+      "normal_bg": "#272C32",
+      "hovered_bg": "#353B43",
+      "selected_bg": "#3A4451",
+      "normal_text": "#EDEDED"
+    },
+    "misc": { "border_width": 2, "border_colour": "#445364" }
+  },
+  "UIHorizontalSlider": {
+    "colours": {
+      "normal_bg": "#23282E",
+      "hovered_bg": "#2F353D",
+      "selected_bg": "#3F4752",
+      "disabled_bg": "#1A1E22"
+    },
+    "misc": {
+      "border_width": 2,
+      "border_colour": "#3B4655",
+      "shape_corner_radius": 6
+    }
+  }
+}
